@@ -75,7 +75,6 @@
 
 <!-- GitHub Stats -->
 <img src="https://github-stats-extended.vercel.app/api?username=Yimencodehub&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-
 <!-- Top Languages -->
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yimencodehub&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 
@@ -88,13 +87,7 @@
 </div>
 
 <br>
- 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yimencodehub&theme=tokyo-night&hide_border=true" width="100%" />
-
-</div><br>
 
 <h2>🐍 Contribution Snake</h2>
 
