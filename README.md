@@ -87,6 +87,13 @@
 </div>
 
 <br>
+ 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yimencodehub&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div><br>
 
 <h2>🐍 Contribution Snake</h2>
 
