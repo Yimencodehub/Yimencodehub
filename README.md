@@ -73,10 +73,27 @@
 
 
 
-<!-- GitHub Stats -->
-<img src="https://github-stats-extended.vercel.app/api?username=Yimencodehub&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-<!-- Top Languages -->
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yimencodehub&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=Yimencodehub&show_icons=true&theme=tokyonight&hide_border=true"
+        alt="Yimen Anmaw GitHub Stats"
+        width="100%"
+      />
+    </td>
+    <td align="center" width="50%">
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yimencodehub&layout=compact&theme=tokyonight&hide_border=true"
+        alt="Yimen Anmaw Most Used Languages"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
 ## 🔥 GitHub Streak
 
